@@ -609,6 +609,40 @@ with st.sidebar:
         _reset_chat()
         st.rerun()
 
+    # Di HP, isi halaman awal lebih tinggi dari layar dan Streamlit otomatis menggulir
+    # wadah chat ke paling bawah, sehingga header terdorong keluar layar. Selama belum ada
+    # percakapan, gulir balik ke atas. Akibatnya Streamlit menganggap pengunjung sudah
+    # menggulir sendiri dan berhenti mengikuti jawaban baru, jadi saat pertanyaan sedang
+    # dijawab (is_busy) wadahnya digulir ke bawah lagi supaya jawaban kembali diikuti.
+    # Diulang beberapa kali karena Streamlit ikut menggulir setiap ada elemen yang selesai
+    # dirender, dan berhenti begitu pengunjung menggulir sendiri. Ditaruh di sidebar supaya
+    # iframe kosongnya tidak menambah jarak di area chat.
+    scroll_target = None
+    if is_busy:
+        scroll_target = "bottom"
+    elif len(st.session_state.get("messages", [])) <= 1:
+        scroll_target = "top"
+    if scroll_target:
+        st.components.v1.html(
+            """
+            <script>
+                if (window.parent.innerWidth <= 768) {
+                    const parentWin = window.parent;
+                    const toTop = "%s" === "top";
+                    let userScrolled = false;
+                    ['wheel', 'touchstart', 'keydown'].forEach((ev) =>
+                        parentWin.addEventListener(ev, () => { userScrolled = true; }, { once: true, passive: true })
+                    );
+                    [50, 300, 800, 1500].forEach((ms) => setTimeout(() => {
+                        const box = parentWin.document.querySelector('[data-testid="stAppScrollToBottomContainer"]');
+                        if (box && !userScrolled) box.scrollTop = toTop ? 0 : box.scrollHeight;
+                    }, ms));
+                }
+            </script>
+            """ % scroll_target,
+            height=0, width=0
+        )
+
 
 # 6. Main Header Banner
 st.markdown("""

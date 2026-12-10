@@ -9,6 +9,7 @@
   - **Main Camera — JC261**: Front Road-view Camera (kamera utama menghadap jalan, selalu terpasang).
   - **Sub Camera (pilih salah satu tipe, menyesuaikan kebutuhan)**:
     - **JC171**: DMS AI Driver-facing Camera — arah kamera khusus fokus ke sopir saja (bukan keseluruhan kabin), sehingga posisi & sudut pemasangan harus presisi mengarah ke wajah sopir agar deteksi AI (kelelahan, distraksi mengemudi) berfungsi akurat.
+    - **CE07**: Wide-angle Waterproof Camera, resolusi 1280x720 (opsional). Rating IP dan detail penempatannya belum terdokumentasi.
     - **CI01**: Infrared Cabin-view Camera (Basic Camera) — memantau keseluruhan kabin (sopir & penumpang), tanpa analisis AI. Posisi pemasangan lebih fleksibel, umumnya di tengah dashboard atau pojok sisi penumpang depan dengan sudut diagonal, menyesuaikan kebutuhan pemasangan.
 - **Fitur Unggulan**:
   - **Live Streaming 4G LTE**: Memantau video jalan & kabin real-time.
@@ -28,12 +29,13 @@
 - **Fitur Unggulan**:
   - **Up to 5 Channels**: Memantau jalan depan, kabin, sisi kanan, sisi kiri, kargo/belakang.
   - **Kamera Tahan Cuaca (CE04)**: IP67 waterproof untuk dipasang di luar/kargo.
+  - **Kamera Wide-Angle Waterproof (CE07, opsional)**: sub-camera wide-angle waterproof, resolusi 1280x720. Rating IP-nya belum terdokumentasi, jadi JANGAN disamakan dengan CE04 (IP67).
   - **DMS & ADAS AI (DMS butuh sub camera JC171 sebagai salah satu channel)**: DMS mendeteksi kelelahan sopir (menguap, mata tertutup), gangguan saat mengemudi (merokok, main HP, pandangan tidak ke depan), serta wajah tidak terdeteksi (no face detected); ADAS jadi asisten keselamatan berkendara.
   - **Event Voice Alert**: Peringatan suara otomatis untuk kondisi Fatigue, No SD Card, dan Overspeed, keluar dari unit dashcam-nya sendiri (bukan dari Buzzer Alarm terpisah, lihat bagian Sensor & Aksesori).
   - **Storage Besar & Image Capturing**: Dual microSD Slot (hingga 512GB / 2x256GB; microSD adalah aksesori berbayar terpisah dari unit dasar), mendukung perekaman video maupun foto.
   - **Wi-Fi Connectivity**: jalur alternatif pengiriman data tracking saat sinyal seluler lemah/tidak ada tapi tersedia infrastruktur WiFi di lokasi (SSID perlu didaftarkan dulu ke sistem); lihat penjelasan lengkap di bagian A (JC261).
   - **Engine Cut-Off & SOS Button**: Fitur keamanan standar keselamatan industri.
-  - **Auto-Capture Event**: Otomatis merekam dan mengunggah klip video saat terjadi insiden / pengereman mendadak / overspeeding, berlaku di semua channel kamera yang terpasang (termasuk CE04), selama fiturnya sudah disetting/request aktif.
+  - **Auto-Capture Event**: Otomatis merekam dan mengunggah klip video saat terjadi insiden / pengereman mendadak / overspeeding, berlaku di semua channel kamera yang terpasang (termasuk CE04 dan CE07), selama fiturnya sudah disetting/request aktif.
   - **Harsh Driving Behaviour**: Deteksi pengereman mendadak (HB), akselerasi mendadak (HA), dan manuver tajam / Harsh Cornering (HC).
   - **Analog & Serial Ports**: Mendukung koneksi berbagai sensor tambahan dan integrasi relay.
 
@@ -108,7 +110,7 @@ IntelliTrac memantau bahan bakar **melalui pembacaan data ECU lewat Modul OBD-II
 
 ## 3. Fitur Platform Web & Solusi Aplikasi
 
-- **Fleet Management System (FMS)**: Web dashboard & mobile app (Android: bisa diunduh di Google Play Store dengan link https://play.google.com/store/apps/details?id=com.intimap.mobile.hawk, serta tersedia juga untuk iOS) untuk tracking real-time, geofence, playback perjalanan, dan laporan performa.
+- **Fleet Management System (FMS)**: Web dashboard & mobile app (Android di Google Play Store: https://u.tracker.co.id/android, iOS di App Store: https://u.tracker.co.id/ios) untuk tracking real-time, geofence, playback perjalanan, dan laporan performa. Geofence dibuat dan diedit lewat web dashboard; di mobile app geofence hanya bisa ditampilkan atau disembunyikan di peta.
 - **Transport Management System (TMS)**: Solusi alur pengiriman barang, manajemen POD (Proof of Delivery), penugasan driver, dan pelacakan resi.
 - **Smart Public Transport**: Integrasi sistem angkutan umum dengan aplikasi jadwal dan sistem pemerintah.
 - **Smart Cold Chain System**: Monitoring rantai dingin terintegrasi sensor suhu & pintu dengan sistem ERP perusahaan.

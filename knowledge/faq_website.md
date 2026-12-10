@@ -164,9 +164,11 @@ Fitur ini tersedia di seluruh lini produk: VT-45 Lite, VT-45, JC261, dan JC450.
 
 ## Q14. Apakah Tersedia Aplikasi Mobile Android dan iOS?
 
-Ya. IntelliTrac menyediakan aplikasi mobile untuk Android dan iOS, selain web dashboard dan aplikasi desktop. Android bisa diunduh di [Google Play Store](https://play.google.com/store/apps/details?id=com.intimap.mobile.hawk), dan iOS tersedia untuk perangkat iPhone/iPad.
+Ya. IntelliTrac menyediakan aplikasi mobile untuk Android dan iOS, selain web dashboard dan aplikasi desktop. Android bisa diunduh di [Google Play Store](https://u.tracker.co.id/android), dan iOS (iPhone/iPad) di [App Store](https://u.tracker.co.id/ios).
 
-Lewat aplikasi mobile, pengguna bisa melakukan live tracking, mengatur geofence, melihat playback perjalanan, menerima notifikasi, mengakses laporan performa, sampai menjalankan Driver Pre-Start Checklist (P2H).
+Lewat aplikasi mobile, pengguna bisa melakukan live tracking, menampilkan atau menyembunyikan geofence di peta, melihat playback perjalanan, menerima notifikasi, mengakses laporan performa, sampai menjalankan Driver Pre-Start Checklist (P2H).
+
+> **Catatan untuk Mintel**: membuat dan mengedit geofence hanya bisa lewat web dashboard. Di aplikasi mobile, geofence yang sudah dibuat hanya bisa ditampilkan atau disembunyikan di peta, jadi JANGAN menyatakan geofence bisa dibuat, digambar, atau diatur dari HP.
 
 ---
 

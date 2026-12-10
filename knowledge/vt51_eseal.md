@@ -127,4 +127,6 @@ Versi halaman web memakai nama manfaat berbeda untuk poin yang sama:
 >
 > Soal **integrasi API**: SPIONAM dan SILACAK tercantum sebagai integrasi yang didukung, tapi detail teknis, persyaratan, dan biayanya tidak ada di knowledge base. Arahkan ke Sales Executive untuk peninjauan.
 >
-> Hal yang **tidak tercantum** di katalog maupun halaman web dan statusnya TIDAK DIKETAHUI (jangan dikarang, arahkan ke Sales Executive): kegunaan spesifik fitur Bluetooth opsional, harga unit dan biaya kunci RFID tambahan, masa garansi VT-51, serta dukungan jaringan 2G (meski salah satu opsi modul GSM-nya Quectel M25, jangan menyebut VT-51 punya fallback 2G).
+> Soal **Bluetooth**: cukup sampaikan bahwa Bluetooth adalah fitur opsional, lalu arahkan ke Sales Executive untuk penjelasan kegunaannya. JANGAN menjelaskan cara kerjanya, JANGAN mengaitkannya dengan cara membuka segel, dan JANGAN menyebutnya "belum terdokumentasi" atau "tidak diketahui" ke customer.
+>
+> Hal yang **tidak tercantum** di katalog maupun halaman web dan statusnya TIDAK DIKETAHUI (jangan dikarang, arahkan ke Sales Executive): harga unit dan biaya kunci RFID tambahan, masa garansi VT-51, serta dukungan jaringan 2G (meski salah satu opsi modul GSM-nya Quectel M25, jangan menyebut VT-51 punya fallback 2G).

@@ -790,17 +790,21 @@ if is_busy:
                     role = "user" if msg["role"] == "user" else "model"
                     formatted_history.append({"role": role, "parts": [{"text": msg["content"]}]})
 
-                # Urutan fallback disusun dari yang tercepat, berdasarkan pengukuran
-                # dengan system instruction penuh (8 model, 3 ronde round-robin,
-                # Agustus 2026). Angka di komentar adalah rata-rata waktu jawab.
-                # Dua teratas praktis seri (selisih 0,02 dtk, rentang tumpang tindih).
+                # Urutan fallback disusun dari yang tercepat dan paling stabil, berdasarkan
+                # pengukuran dengan system instruction penuh (~25.400 token, 3 ronde
+                # round-robin, 10 Desember 2026). Angka di komentar adalah rata-rata waktu
+                # jawab yang berhasil, lalu jumlah berhasil/percobaan. Dua Flash Lite memakai
+                # sesi 1 (3 percobaan); empat model Flash memakai gabungan sesi 1 dan 2
+                # (6 percobaan). Kegagalan berupa 503 (server penuh) atau timeout stream.
+                # gemini-3.7-flash dan gemini-3.5-flash dihapus karena deprecated
+                # (3.7 Flash sudah dialihkan Google ke 3.8 Flash).
                 fallback_models = [
-                    "gemini-3.5-flash-lite",   #  3,23 dtk
-                    "gemini-3.1-flash-lite",   #  3,21 dtk
-                    "gemini-3.7-flash",        #  8,84 dtk
-                    "gemini-3-flash-preview",  # 11,71 dtk
-                    "gemini-3.6-flash",        # 13,59 dtk
-                    "gemini-3.5-flash"         # 21,11 dtk
+                    "gemini-3.5-flash-lite",   #  2,19 dtk, 3/3
+                    "gemini-3.1-flash-lite",   #  6,25 dtk, 3/3
+                    "gemini-3-flash-preview",  # 10,50 dtk, 6/6
+                    "gemini-3.8-flash",        # 12,42 dtk, 5/6
+                    "gemini-3.6-flash",        # 13,99 dtk, 4/6
+                    "gemini-4-hydrogen"        # 14,47 dtk, 2/6 (model baru, sering 503/timeout)
                 ]
 
                 chat_config = types.GenerateContentConfig(

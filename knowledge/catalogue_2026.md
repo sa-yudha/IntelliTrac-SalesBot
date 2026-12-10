@@ -9,7 +9,7 @@
   - **Main Camera — JC261**: Front Road-view Camera (kamera utama menghadap jalan, selalu terpasang).
   - **Sub Camera (pilih salah satu tipe, menyesuaikan kebutuhan)**:
     - **JC171**: DMS AI Driver-facing Camera — arah kamera khusus fokus ke sopir saja (bukan keseluruhan kabin), sehingga posisi & sudut pemasangan harus presisi mengarah ke wajah sopir agar deteksi AI (kelelahan, distraksi mengemudi) berfungsi akurat.
-    - **CE07**: Wide-angle Waterproof Camera, resolusi 1280x720 (opsional). Rating IP dan detail penempatannya belum terdokumentasi.
+    - **CE07**: Wide-angle Waterproof Camera (opsional): IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 145° horizontal / 74° vertikal / 170° diagonal, gambar berwarna di siang hari dan monokrom di malam hari.
     - **CI01**: Infrared Cabin-view Camera (Basic Camera) — memantau keseluruhan kabin (sopir & penumpang), tanpa analisis AI. Posisi pemasangan lebih fleksibel, umumnya di tengah dashboard atau pojok sisi penumpang depan dengan sudut diagonal, menyesuaikan kebutuhan pemasangan.
 - **Fitur Unggulan**:
   - **Live Streaming 4G LTE**: Memantau video jalan & kabin real-time.
@@ -29,7 +29,7 @@
 - **Fitur Unggulan**:
   - **Up to 5 Channels**: Memantau jalan depan, kabin, sisi kanan, sisi kiri, kargo/belakang.
   - **Kamera Tahan Cuaca (CE04)**: IP67 waterproof untuk dipasang di luar/kargo.
-  - **Kamera Wide-Angle Waterproof (CE07, opsional)**: sub-camera wide-angle waterproof, resolusi 1280x720. Rating IP-nya belum terdokumentasi, jadi JANGAN disamakan dengan CE04 (IP67).
+  - **Kamera Wide-Angle Waterproof (CE07, opsional)**: sub-camera IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 145° horizontal / 74° vertikal / 170° diagonal, gambar berwarna di siang hari dan monokrom di malam hari.
   - **DMS & ADAS AI (DMS butuh sub camera JC171 sebagai salah satu channel)**: DMS mendeteksi kelelahan sopir (menguap, mata tertutup), gangguan saat mengemudi (merokok, main HP, pandangan tidak ke depan), serta wajah tidak terdeteksi (no face detected); ADAS jadi asisten keselamatan berkendara.
   - **Event Voice Alert**: Peringatan suara otomatis untuk kondisi Fatigue, No SD Card, dan Overspeed, keluar dari unit dashcam-nya sendiri (bukan dari Buzzer Alarm terpisah, lihat bagian Sensor & Aksesori).
   - **Storage Besar & Image Capturing**: Dual microSD Slot (hingga 512GB / 2x256GB; microSD adalah aksesori berbayar terpisah dari unit dasar), mendukung perekaman video maupun foto.

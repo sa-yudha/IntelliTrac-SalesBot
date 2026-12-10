@@ -149,6 +149,11 @@ st.markdown("""
     .main {
         background-color: transparent;
     }
+    /* Bawaan Streamlit menyembunyikan tombol tutup sidebar (<<) sampai kursor masuk
+       ke sidebar, sehingga pengunjung desktop tidak tahu sidebar bisa ditutup. */
+    [data-testid="stSidebarCollapseButton"] {
+        visibility: visible !important;
+    }
     [data-testid="stSidebar"] {
         background-color: light-dark(#FDFDFE, #00212b);
         border-right: 1px solid light-dark(rgba(10, 37, 64, 0.08), rgba(147, 161, 161, 0.14));

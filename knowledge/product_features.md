@@ -32,7 +32,7 @@
 | Perangkat | Rating IP | Keterangan |
 |---|---|---|
 | VT-45 | IP65 | Tahan debu & cipratan air |
-| Kamera CE04 (aksesori JC450) | IP67 | Waterproof, untuk pemasangan di luar/kargo |
+| Kamera CE04 (sub-camera JC261/JC450) | IP67 | Waterproof, kamera rear-view untuk pemasangan di luar/kargo/belakang |
 | VT-51 E-Seal | IP67 | Waterproof, segel elektronik untuk pintu kargo/kontainer (detail di `vt51_eseal.md`) |
 | Kamera CE07 (sub-camera opsional JC261/JC450) | IP67 | Waterproof, kamera wide-angle |
 | VT-45 Lite | *tidak terdokumentasi* | Belum ada data rating resmi di knowledge base |

@@ -10,7 +10,7 @@
 
 - **Kategori**: Segel elektronik (*e-seal*) dengan GPS tracking 4G, untuk mengamankan dan memantau pintu kargo, kontainer, dan aset bergerak.
 - **Tagline**: "Ultimate Cargo Protection", "Track Smarter, Secure Better", "Pantau Akurat, Segel Aman, Kargo Terlindungi".
-- **Cara kerja singkat**: tali baja (lock hook) dikaitkan ke pintu kargo/kontainer, lalu unit mengunci otomatis. Segel hanya bisa dibuka lewat perintah jarak jauh (SMS atau aplikasi Android/iOS) atau kunci RFID yang sudah terotorisasi. Setiap upaya perusakan dikirim sebagai peringatan ke sistem.
+- **Cara kerja singkat**: tali baja (lock hook) dikaitkan ke pintu kargo/kontainer, lalu unit mengunci otomatis. Segel hanya bisa dibuka lewat perintah jarak jauh (SMS atau aplikasi Android/iOS) atau kunci RFID yang sudah terotorisasi, serta lewat Bluetooth bila opsi Bluetooth Unlock dipasang. Setiap upaya perusakan dikirim sebagai peringatan ke sistem.
 - **Sumber daya**: baterai internal isi ulang 10.000 mAh, tidak mengambil daya dari kendaraan.
 - **Slogan halaman web**: "Smart Lock, Smart Track, Ultimate Cargo Protection!"
 
@@ -53,7 +53,7 @@ VT-51 E-Seal dapat diintegrasikan dengan:
 - 2 RFID Keys Included (2 kunci RFID sudah termasuk dalam paket)
 - Cover Open Detection (deteksi penutup unit dibuka)
 - Fast & Accurate Positioning
-- Bluetooth (opsional)
+- Bluetooth Unlock (opsional)
 
 ## Keunggulan
 
@@ -127,6 +127,6 @@ Versi halaman web memakai nama manfaat berbeda untuk poin yang sama:
 >
 > Soal **integrasi API**: SPIONAM dan SILACAK tercantum sebagai integrasi yang didukung, tapi detail teknis, persyaratan, dan biayanya tidak ada di knowledge base. Arahkan ke Sales Executive untuk peninjauan.
 >
-> Soal **Bluetooth**: cukup sampaikan bahwa Bluetooth adalah fitur opsional, lalu arahkan ke Sales Executive untuk penjelasan kegunaannya. JANGAN menjelaskan cara kerjanya, JANGAN mengaitkannya dengan cara membuka segel, dan JANGAN menyebutnya "belum terdokumentasi" atau "tidak diketahui" ke customer.
+> Soal **Bluetooth**: sesuai katalog 2026.12, Bluetooth di VT-51 adalah fitur opsional **Bluetooth Unlock**, yaitu opsi tambahan untuk membuka segel lewat Bluetooth. Cukup sebutkan bahwa opsi ini ada, lalu arahkan ke Sales Executive untuk detail cara kerja, perangkat yang dipakai, dan ketersediaannya. JANGAN menjelaskan cara kerjanya sendiri, JANGAN menyebutnya sebagai cara buka utama (cara normal tetap kartu RFID), dan JANGAN menyebutnya "belum terdokumentasi" atau "tidak diketahui" ke customer.
 >
 > Hal yang **tidak tercantum** di katalog maupun halaman web dan statusnya TIDAK DIKETAHUI (jangan dikarang, arahkan ke Sales Executive): harga unit dan biaya kunci RFID tambahan, masa garansi VT-51, serta dukungan jaringan 2G (meski salah satu opsi modul GSM-nya Quectel M25, jangan menyebut VT-51 punya fallback 2G).

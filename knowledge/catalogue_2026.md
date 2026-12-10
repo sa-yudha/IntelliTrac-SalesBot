@@ -9,8 +9,9 @@
   - **Main Camera — JC261**: Front Road-view Camera (kamera utama menghadap jalan, selalu terpasang).
   - **Sub Camera (pilih salah satu tipe, menyesuaikan kebutuhan)**:
     - **JC171**: DMS AI Driver-facing Camera — arah kamera khusus fokus ke sopir saja (bukan keseluruhan kabin), sehingga posisi & sudut pemasangan harus presisi mengarah ke wajah sopir agar deteksi AI (kelelahan, distraksi mengemudi) berfungsi akurat.
-    - **CE07**: Wide-angle Waterproof Camera (opsional): IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 145° horizontal / 74° vertikal / 170° diagonal, gambar berwarna di siang hari dan monokrom di malam hari.
+    - **CE07**: Wide-angle Waterproof Camera (opsional): IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 145° horizontal / 74° vertikal / 170° diagonal, gambar berwarna di siang hari dan monokrom di malam hari. Di JC261 umumnya dipasang di dalam kabin untuk memantau area penumpang/kursi belakang secara luas.
     - **CI01**: Infrared Cabin-view Camera (Basic Camera) — memantau keseluruhan kabin (sopir & penumpang), tanpa analisis AI. Posisi pemasangan lebih fleksibel, umumnya di tengah dashboard atau pojok sisi penumpang depan dengan sudut diagonal, menyesuaikan kebutuhan pemasangan.
+    - **CE04**: Rear-view Waterproof Camera: IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 105° horizontal / 60° vertikal / 145° diagonal, gambar full color. Dipasang di bagian belakang kendaraan (misal bak/boks truk) untuk pandangan mundur.
 - **Fitur Unggulan**:
   - **Live Streaming 4G LTE**: Memantau video jalan & kabin real-time.
   - **Dual-Channel Recording & Image Capturing**: Perekaman video dan foto disimpan langsung di microSD (hingga 256GB; microSD adalah aksesori berbayar terpisah dari unit dasar).
@@ -28,7 +29,7 @@
 - **Fungsi Utama**: Solusi pengawasan maksimal untuk armada komersial besar, truk kargo, bus, atau truk tambang.
 - **Fitur Unggulan**:
   - **Up to 5 Channels**: Memantau jalan depan, kabin, sisi kanan, sisi kiri, kargo/belakang.
-  - **Kamera Tahan Cuaca (CE04)**: IP67 waterproof untuk dipasang di luar/kargo.
+  - **Kamera Tahan Cuaca (CE04)**: Outdoor Waterproof Rear-view Camera dengan LED bawaan, IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 105° horizontal / 60° vertikal / 145° diagonal, full color, untuk dipasang di luar/kargo/belakang.
   - **Kamera Wide-Angle Waterproof (CE07, opsional)**: sub-camera IP67, hingga 1280x720 pada 15 FPS, lensa F2.0, sudut pandang 145° horizontal / 74° vertikal / 170° diagonal, gambar berwarna di siang hari dan monokrom di malam hari.
   - **DMS & ADAS AI (DMS butuh sub camera JC171 sebagai salah satu channel)**: DMS mendeteksi kelelahan sopir (menguap, mata tertutup), gangguan saat mengemudi (merokok, main HP, pandangan tidak ke depan), serta wajah tidak terdeteksi (no face detected); ADAS jadi asisten keselamatan berkendara.
   - **Event Voice Alert**: Peringatan suara otomatis untuk kondisi Fatigue, No SD Card, dan Overspeed, keluar dari unit dashcam-nya sendiri (bukan dari Buzzer Alarm terpisah, lihat bagian Sensor & Aksesori).

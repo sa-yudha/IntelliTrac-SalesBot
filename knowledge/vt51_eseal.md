@@ -1,6 +1,6 @@
 # Knowledge Base: IntelliTrac GPS Tracker VT-51 E-Seal
 
-> **Sumber**: Katalog resmi "VT-51 E-Seal Catalogue 2026.11.03" (3 halaman) dan halaman produk
+> **Sumber**: Katalog resmi "VT-51 E-Seal Catalogue 2026.11.03" (3 halaman), "IntelliTrac Product Catalogue 2026.12" (daftar More Features), dan halaman produk
 > https://intellitrac.co.id/products/vt-51e-seal (diambil 11 November 2026). Spesifikasi teknis di
 > kedua sumber identik. Bagian "Peruntukan" dan "Integrasi API" hanya ada di halaman web.
 
@@ -47,12 +47,13 @@ VT-51 E-Seal dapat diintegrasikan dengan:
 
 - Polygon Geofence
 - Lock/Unlock Audit Trail (riwayat buka/kunci segel)
-- Shock Resistant
-- Authorized Access Control
+- Vibration Detection (deteksi getaran)
+- Unauthorized RFID Alert (peringatan RFID tidak sah)
 - Automatic Power Saving
 - 2 RFID Keys Included (2 kunci RFID sudah termasuk dalam paket)
 - Cover Open Detection (deteksi penutup unit dibuka)
-- Fast & Accurate Positioning
+- Multi-GNSS Positioning
+- IP67 Waterproof
 - Bluetooth Unlock (opsional)
 
 ## Keunggulan
@@ -113,7 +114,7 @@ Versi halaman web memakai nama manfaat berbeda untuk poin yang sama:
 
 ---
 
-> **Catatan untuk Mintel**: VT-51 E-Seal adalah **segel elektronik untuk pintu kargo/kontainer**, bukan GPS tracker kendaraan. Perangkat ini bertenaga baterai sendiri dan tidak tersambung ke kelistrikan kendaraan, jadi JANGAN mengaitkannya dengan fitur kendaraan seperti Engine Cut-Off, deteksi ignition/mesin, hourmeter, OBD-II CAN800, sensor suhu, atau perilaku mengemudi (HA/HB). Kalau customer butuh pelacakan kendaraannya sekaligus, sampaikan bahwa VT-51 bisa dipadukan dengan GPS tracker kendaraan (VT-45 Lite/VT-45) dan arahkan ke Sales Executive untuk konfigurasinya.
+> **Catatan untuk Mintel**: VT-51 E-Seal adalah **segel elektronik untuk pintu kargo/kontainer**, bukan GPS tracker kendaraan. Perangkat ini bertenaga baterai sendiri dan tidak tersambung ke kelistrikan kendaraan, jadi JANGAN mengaitkannya dengan fitur kendaraan seperti Engine Cut-Off, deteksi ignition/mesin, hourmeter, CANBus OBD-II, sensor suhu, atau perilaku mengemudi (HA/HB). Kalau customer butuh pelacakan kendaraannya sekaligus, sampaikan bahwa VT-51 bisa dipadukan dengan GPS tracker kendaraan (VT-45 Lite/VT-45) dan arahkan ke Sales Executive untuk konfigurasinya.
 >
 > Soal **SMS**: di VT-51, SMS dipakai sebagai salah satu cara mengirim perintah buka segel dan sebagai mode transmisi data perangkat. Ini TIDAK mengubah ketentuan bahwa SMS bukan kanal notifikasi alert platform IntelliTrac. Peringatan perusakan VT-51 dikirim "ke sistem/platform", jadi JANGAN menjanjikan peringatan perusakan dikirim lewat SMS ke HP customer.
 >

@@ -34,7 +34,7 @@ Sistem ini melibatkan lima komponen: GPS Tracker, satelit GPS, jaringan seluler,
 
 Perangkat menerima sinyal dari satelit GPS yang berisi data waktu presisi dan posisi orbit satelit (*ephemeris*), bukan koordinat kendaraan. Dengan sinyal dari minimal 4 satelit, perangkat menghitung sendiri koordinat lintang, bujur, dan ketinggiannya lewat metode trilaterasi. Komunikasi dengan satelit ini satu arah: perangkat hanya menerima, tidak pernah mengirim apa pun ke satelit.
 
-Setelah posisi dihitung, perangkat mengirim koordinat itu beserta data status kendaraan (mesin, kecepatan, sensor) ke server IntelliTrac lewat jaringan seluler 4G LTE (tipe tertentu seperti VT-45 punya fallback ke 2G/GSM). Server kemudian memproses data tersebut dan menampilkannya lewat web browser, aplikasi desktop, maupun aplikasi smartphone.
+Setelah posisi dihitung, perangkat mengirim koordinat itu beserta data status kendaraan (mesin, kecepatan, sensor) ke server IntelliTrac lewat jaringan seluler 4G LTE (VT-45, JC261, dan JC450 punya fallback ke 2G/GSM; jaringan 3G sudah tidak beroperasi di Indonesia). Server kemudian memproses data tersebut dan menampilkannya lewat web browser, aplikasi desktop, maupun aplikasi smartphone.
 
 > **Catatan untuk Mintel**: jangan menyatakan bahwa "satelit mengirimkan sinyal kembali ke perangkat" atau bahwa "satelit mengirimkan koordinat". GPS bersifat pasif/satu arah dan koordinat dihitung oleh perangkat. Calon customer dari sektor tambang dan logistik sering memiliki tim teknis yang paham hal ini.
 

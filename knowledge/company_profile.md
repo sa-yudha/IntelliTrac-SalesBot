@@ -3,7 +3,7 @@
 ## Tentang PT Intimap / IntelliTrac GPS
 PT Intimap adalah mitra resmi dan penyedia resmi solusi telematika serta manajemen armada IntelliTrac GPS di Indonesia. 
 IntelliTrac GPS merupakan penyedia solusi telematika dan manajemen armada terkemuka di bawah naungan Virtual Map (Australia) Pty Ltd yang berpengalaman lebih dari 35 tahun melayani klien di berbagai negara.
-Sejak tahun 2008, IntelliTrac hadir di Indonesia sebagai mitra terpercaya berbagai sektor industri dari Sabang sampai Merauke.
+Sejak tahun 2008, IntelliTrac hadir di Indonesia sebagai mitra terpercaya berbagai sektor industri dari Sabang sampai Merauke, dengan lebih dari 50.000 unit terpasang yang terintegrasi ke dalam Fleet Management System.
 
 ## Keunggulan Utama IntelliTrac Indonesia
 1. **Pengalaman Global 35+ Tahun**: Pengalaman panjang dalam telematika dan Fleet Management System.
@@ -22,7 +22,7 @@ Sejak tahun 2008, IntelliTrac hadir di Indonesia sebagai mitra terpercaya berbag
 - **Transport Management System (TMS)**: Pengelolaan logistik, pengiriman barang, serta integrasi rute & rincian pengiriman.
 - **Smart Public Transport & Utility System**: Pengawasan transportasi umum (seperti JakLingko, TransJakarta) terintegrasi dengan Kemenhub.
 - **Waste Management System**: Pengawasan armada pengangkut sampah dan truk kebersihan, termasuk integrasi dengan sistem Silacak KLHK untuk armada pengangkut limbah B3 (lihat `silacak_klhk.md`).
-- **Mining Fleet Optimization System**: Pengawasan armada tambang (dump truck, excavator, bulldozer) dengan sensor berat/PTO dan keselamatan K3.
+- **Mining Fleet Optimization System**: Pengawasan armada tambang (dump truck, excavator, bulldozer) dengan pemantauan jam kerja aktual alat berat (PTO Indicator) dan peningkatan standar K3.
 - **Smart Cold Chain Integrated System**: Pemantauan suhu pendingin (reefer container/truck) real-time secara end-to-end.
 - **IoT Hub Streaming**: Live streaming dashcam AI (ADAS & DMS) untuk pengawasan kabin & pengemudi.
 - **Driver Pre-Start Checklist (P2H)**: Pengecekan harian kendaraan via aplikasi mobile sebelum beroperasi.

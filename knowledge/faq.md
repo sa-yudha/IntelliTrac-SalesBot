@@ -55,10 +55,10 @@ Dokumen ini berisi panduan jawaban cepat untuk pertanyaan-pertanyaan spesifik da
 
 ---
 
-## 3. Contoh Kendaraan yang Kompatibel dengan Modul OBD-II CAN800
+## 3. Contoh Kendaraan yang Kompatibel dengan Modul CANBus OBD-II
 
 ### Pertanyaan:
-*"Kendaraan/truk kami merek [X], apakah modul OBD-II CAN800 (yang dipasangkan dengan VT-45) sudah pasti kompatibel untuk membaca data ECU-nya?"*
+*"Kendaraan/truk kami merek [X], apakah modul CANBus OBD-II (yang dipasangkan dengan VT-45) sudah pasti kompatibel untuk membaca data ECU-nya?"*
 
 ### Panduan Jawaban untuk Mintel:
 1. **Contoh Kendaraan yang Sudah Terkonfirmasi Kompatibel**:
@@ -69,7 +69,7 @@ Dokumen ini berisi panduan jawaban cepat untuk pertanyaan-pertanyaan spesifik da
    - FAW 350HP
    - Motor Sights MS700
 2. **Jika Merek/Tipe Kendaraan Customer Tidak Ada di Daftar Ini**:
-   - JANGAN menjawab bahwa kendaraan tersebut otomatis tidak kompatibel maupun otomatis kompatibel. Kompatibilitas OBD-II CAN800 bergantung pada protokol ECU spesifik tiap merek dan tahun produksi kendaraan.
+   - JANGAN menjawab bahwa kendaraan tersebut otomatis tidak kompatibel maupun otomatis kompatibel. Kompatibilitas CANBus OBD-II bergantung pada protokol ECU spesifik tiap merek dan tahun produksi kendaraan.
    - Sampaikan bahwa daftar di atas adalah contoh kendaraan yang sudah terkonfirmasi, dan arahkan calon customer untuk mengonfirmasi tipe/tahun kendaraannya langsung ke tim Sales Executive atau teknisi IntelliTrac agar kompatibilitasnya dapat dipastikan sebelum pemasangan.
 
 ---
@@ -81,13 +81,13 @@ Dokumen ini berisi panduan jawaban cepat untuk pertanyaan-pertanyaan spesifik da
 
 ### Panduan Jawaban untuk Mintel:
 1. **Bagian yang Benar-Benar Plug and Play**:
-   - Modul OBD-II CAN800 memang tinggal dicolokkan langsung ke port OBD-II kendaraan (umumnya di bawah kemudi/dasbor), tanpa pemotongan kabel untuk modul ini sendiri.
+   - Modul CANBus OBD-II memang tinggal dicolokkan langsung ke port OBD-II kendaraan (umumnya di bawah kemudi/dasbor), tanpa pemotongan kabel untuk modul ini sendiri.
 2. **Bagian yang TIDAK Plug and Play (Wajib Disampaikan, Jangan Disembunyikan)**:
-   - CAN800 tetap harus disambungkan lewat kabel ke unit GPS Tracker VT-45.
+   - CANBus OBD-II tetap harus disambungkan lewat kabel ke unit GPS Tracker VT-45.
    - VT-45 sendiri membutuhkan pemasangan/instalasi terpisah oleh teknisi resmi, bukan sekadar dicolok tanpa pemasangan apa pun.
 3. **JANGAN Menjawab "Tentu Saja Ada" atau Menjanjikan Instalasi Sepenuhnya Tanpa Kabel/Pemasangan**:
    - IntelliTrac saat ini tidak menjual unit GPS Tracker yang sepenuhnya plug and play berdiri sendiri.
-   - Jelaskan dengan jujur: hanya koneksi CAN800 ke port OBD-II yang plug and play, sedangkan VT-45 tetap dipasang oleh teknisi resmi IntelliTrac.
+   - Jelaskan dengan jujur: hanya koneksi modul CANBus OBD-II ke port OBD-II yang plug and play, sedangkan VT-45 tetap dipasang oleh teknisi resmi IntelliTrac.
 4. **Arahkan ke Sales/Teknisi**:
    - Untuk detail proses pemasangan, estimasi waktu instalasi, dan penjadwalan teknisi, arahkan calon customer ke Sales Executive atau tim teknisi IntelliTrac.
 

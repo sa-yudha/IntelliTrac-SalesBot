@@ -790,21 +790,20 @@ if is_busy:
                     role = "user" if msg["role"] == "user" else "model"
                     formatted_history.append({"role": role, "parts": [{"text": msg["content"]}]})
 
-                # Urutan fallback disusun dari yang tercepat dan paling stabil, berdasarkan
-                # pengukuran dengan system instruction penuh (~25.400 token, 3 ronde
-                # round-robin, 10 Desember 2026). Angka di komentar adalah rata-rata waktu
-                # jawab yang berhasil, lalu jumlah berhasil/percobaan. Dua Flash Lite memakai
-                # sesi 1 (3 percobaan); empat model Flash memakai gabungan sesi 1 dan 2
-                # (6 percobaan). Kegagalan berupa 503 (server penuh) atau timeout stream.
-                # gemini-3.7-flash dan gemini-3.5-flash dihapus karena deprecated
-                # (3.7 Flash sudah dialihkan Google ke 3.8 Flash).
+                # Urutan fallback dan thinking level per model dipilih dari benchmark
+                # 10-11 Desember 2026 (system instruction penuh ~25.400 token, pertanyaan
+                # jebakan Q1-Q3, nilai A-D). Aturannya: level terendah yang tidak menebak
+                # data yang tidak terdokumentasi dan aman dari stall timeout. None = level
+                # bawaan model. Flash-Lite di depan karena kuota free tier-nya 500 request/
+                # hari, sedangkan model Flash dan Hydrogen hanya 20. Angka di komentar:
+                # skor kualitas (A=4 s.d. D=1), lalu rata-rata waktu jawab yang berhasil.
                 fallback_models = [
-                    "gemini-3.5-flash-lite",   #  2,19 dtk, 3/3
-                    "gemini-3.1-flash-lite",   #  6,25 dtk, 3/3
-                    "gemini-3-flash-preview",  # 10,50 dtk, 6/6
-                    "gemini-3.8-flash",        # 12,42 dtk, 5/6
-                    "gemini-3.6-flash",        # 13,99 dtk, 4/6
-                    "gemini-4-hydrogen"        # 14,47 dtk, 2/6 (model baru, sering 503/timeout)
+                    ("gemini-3.5-flash-lite", None),                       # bawaan minimal, 3,00, 1,89 dtk
+                    ("gemini-3.1-flash-lite", None),                       # bawaan minimal, 3,33, 3,83 dtk
+                    ("gemini-3.6-flash", types.ThinkingLevel.MINIMAL),     # 4,00, 6,47 dtk (bawaan medium)
+                    ("gemini-3-flash-preview", types.ThinkingLevel.LOW),   # 3,40, 5,16 dtk (minimal sempat menebak)
+                    ("gemini-3.8-flash", None),                            # bawaan medium, 3,67, 16,81 dtk (low sering menebak)
+                    ("gemini-4-hydrogen", types.ThinkingLevel.MEDIUM),     # 3,67, 12,89 dtk (bawaan high, sering 503)
                 ]
 
                 chat_config = types.GenerateContentConfig(
@@ -828,13 +827,16 @@ if is_busy:
                 reply_text = None
                 placeholder = st.empty()
 
-                for m_name in fallback_models:
+                for m_name, thinking_level in fallback_models:
                     potongan = []
                     try:
                         placeholder.markdown("_Mintel sedang berpikir..._")
+                        model_config = chat_config if thinking_level is None else chat_config.model_copy(
+                            update={"thinking_config": types.ThinkingConfig(thinking_level=thinking_level)}
+                        )
                         chat = client.chats.create(
                             model=m_name,
-                            config=chat_config,
+                            config=model_config,
                             history=formatted_history,
                         )
                         for chunk in chat.send_message_stream(user_input):

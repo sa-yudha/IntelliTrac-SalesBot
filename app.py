@@ -192,16 +192,6 @@ st.markdown("""
         margin-top: 5px;
         font-weight: 500;
     }
-    .header-badge {
-        background-color: rgba(255, 255, 255, 0.2);
-        padding: 4px 12px;
-        border-radius: 20px;
-        font-size: 0.72rem;
-        font-weight: 600;
-        display: inline-block;
-        font-family: 'Poppins', sans-serif;
-    }
-    
     /* Real-time Status Badge */
     .status-badge {
         background-color: rgba(37, 211, 102, 0.2);
@@ -654,9 +644,6 @@ st.markdown("""
 <div class="header-container">
     <div class="header-title">IntelliTrac SalesBot 🛰️</div>
     <div class="header-subtitle">Asisten Konsultasi Pre-Sales GPS Tracker, AI Dashcam & Solusi Manajemen Armada PT Intimap</div>
-    <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap; margin-top: 10px;">
-        <div class="header-badge">Powered by Google Gemini AI & Knowledge Base IntelliTrac 2026</div>
-    </div>
 </div>
 """, unsafe_allow_html=True)
 
